@@ -1,0 +1,4 @@
+interface:
+  display_name: "李先生简历助手 Skill · Mr. Li’s Resume Assistant"
+  short_description: "中英文简历与作品集 · Guided resumes, CVs and portfolios"
+  default_prompt: "Use $mr-li-resume-assistant to help me build a resume. Ask one question at a time. 请根据我的沟通语言引导我，看风格和配色后再定稿。"
